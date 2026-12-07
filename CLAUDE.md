@@ -2,6 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## About this file
+
+- **What goes here:** what the site is, how it ships, its page structure, and rules for editing it that the files don't show, each with its reason.
+- **What goes elsewhere:** what the repo is for and how the domain reaches it in `README.md`; a fact about one file in a comment beside it; why a change was made in its commit message. The site is small enough that these two files hold everything, so there is no `docs/` folder.
+- **This repo is public,** this file included: nothing private goes in it.
+- **Before adding a line, name the rule it states,** and sharpen an existing rule rather than adding a neighbour.
+
 ## What this is
 
 A plain static website for Squawk Studio, LLC, served via GitHub Pages at `www.squawkstudio.com` (set by `CNAME`). It is a landing page that links out to the company's products. There is **no build step, no test suite, and no dependencies** — `package.json` is an empty stub. `.nojekyll` disables Jekyll so files are served as-is.
@@ -9,6 +16,8 @@ A plain static website for Squawk Studio, LLC, served via GitHub Pages at `www.s
 ## Deployment
 
 The `gh-pages` branch *is* production. A plain `git push` to `gh-pages` publishes the site immediately — there is no CI or build. Preview locally by opening `index.html` directly or with any static server (e.g. `python3 -m http.server`).
+
+Commit only as `squawkstudio@users.noreply.github.com`, as this clone's git config is set: every commit's address is public here, and a real one would publish it.
 
 ## Critical: the `timerz/` subfolder is foreign
 
