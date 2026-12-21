@@ -31,9 +31,9 @@ trap 'rm -rf "$TMP"' EXIT
 # Trim transparent padding off the toucan so it sits flush against the edge.
 magick images/squawky.png -trim +repage -resize x520 "$TMP/squawky_trim.png"
 
-# CTA pill (408x70) with text composited dead-center — no baseline guesswork.
-magick -size 408x70 xc:none -fill "$ORANGE" -draw "roundrectangle 0,0 407,69 35,35" "$TMP/pill.png"
-magick -background none -fill white -font "$ARIAL_BOLD" -pointsize 31 label:"squawkstudio.com  →" "$TMP/ctatext.png"
+# CTA pill (460x70) with text composited dead-center — no baseline guesswork.
+magick -size 460x70 xc:none -fill "$ORANGE" -draw "roundrectangle 0,0 459,69 35,35" "$TMP/pill.png"
+magick -background none -fill white -font "$ARIAL_BOLD" -pointsize 31 label:"squawksolutions.com  →" "$TMP/ctatext.png"
 # +0+3 optical nudge: geometric centering rides high because the 'q' descender
 # is a thin tail; +3px balances the visible letter body in the pill.
 magick "$TMP/pill.png" "$TMP/ctatext.png" -gravity center -geometry +0+3 -composite "$TMP/cta.png"
@@ -44,7 +44,7 @@ magick -size 1200x630 xc:white \
   \( "$TMP/squawky_trim.png" \) -gravity West -geometry +55+0 -composite \
   -gravity NorthWest \
   -font "$ARIAL_BOLD" -fill "$DARK" -pointsize 92 -annotate +590+195 "Squawk" \
-  -font "$ARIAL_BOLD" -fill "$DARK" -pointsize 92 -annotate +590+307 "Studio" \
+  -font "$ARIAL_BOLD" -fill "$DARK" -pointsize 92 -annotate +590+307 "Solutions" \
   -font "$ARIAL"      -fill "$GREY" -pointsize 36 -annotate +594+387 "Innovative software & apps" \
   \( "$TMP/cta.png" \) -gravity NorthWest -geometry +590+432 -composite \
   -strip -depth 8 \
