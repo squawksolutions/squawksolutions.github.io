@@ -11,7 +11,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A plain static website for Squawk Studio, LLC, served via GitHub Pages at `www.squawkstudio.com` (set by `CNAME`). It is a landing page that links out to the company's products. There is **no build step, no test suite, and no dependencies** — `package.json` is an empty stub. `.nojekyll` disables Jekyll so files are served as-is.
+A plain static website for Squawk Solutions, LLC, served via GitHub Pages at `www.squawksolutions.com` (set by `CNAME`). It is a landing page that links out to the company's products. There is **no build step, no test suite, and no dependencies** — `package.json` is an empty stub. `.nojekyll` disables Jekyll so files are served as-is.
 
 ## Deployment
 
