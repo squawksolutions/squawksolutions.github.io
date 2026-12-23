@@ -236,10 +236,14 @@ a:hover {
     color: var(--ink);
 }
 
-/* Prototypes */
+/* Prototypes and community: the plain sections below the advisory band */
+
+.advisory ~ section {
+    padding-top: 64px;
+}
 
 main > section:last-child {
-    padding-block: 64px;
+    padding-bottom: 64px;
 }
 
 .sectionNote {
@@ -270,6 +274,11 @@ main > section:last-child {
 .prototypes p {
     margin-top: 4px;
     color: var(--ink-soft);
+}
+
+#community p {
+    max-width: 34em;
+    margin-top: 12px;
 }
 
 footer {

@@ -31,7 +31,7 @@ GitHub Pages serves the public repo `squawksolutions/desk-gifts` at `www.squawks
 
 The site is hand-written HTML/CSS/JS — edit the source files directly, there is nothing to compile:
 
-- `index.html` — the landing page, grouped by what a visitor can do: use an app (`#products`, Family Map largest because it is the main product), hire us (`#advisory`), or see what is in development. A product moves from In development to Our apps, and gets a link, once its site is open to the public, so the page never links to a dead one. The advisory section names no client and describes no engagement: that work is confidential.
+- `index.html` — the landing page, grouped by what a visitor can do: use an app (`#products`, Family Map largest because it is the main product), hire us (`#advisory`), see what is in development, or read about our volunteering (`#community`). A product moves from In development to Our apps, and gets a link, once its site is open to the public, so the page never links to a dead one. The advisory section names no client and describes no engagement: that work is confidential.
 - `video.js` — `onVideoClick(link)` / `onPopClick()` drive a fullscreen modal that plays the logo video (`images/squawk-diamond.mp4`) when the logo is clicked.
 - `styles.css` — all styling, including `#video_pop` (the modal overlay); its colours are the variables at the top.
 - `images/familymap-poster.webp` — a copy of Family Map's own sample poster, of a fictional family. Never replace it with a real family's map.
