@@ -177,6 +177,39 @@ a:hover {
     gap: 8px;
 }
 
+/* Desk gifts: the pictures stand on the page, not in a card, so they don't read as two more apps. */
+
+.gifts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 28px;
+    padding-bottom: 72px;
+}
+
+.gifts .pitch,
+.gifts .pitch + p {
+    margin-top: 12px;
+}
+
+.gifts .button {
+    margin-top: 20px;
+    background: var(--ink);
+    color: #fff;
+}
+
+.gift {
+    font-size: 0.95rem;
+}
+
+.gift img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
 /* Advisory: a full-width band, so it reads as a second business and not a third app. */
 
 .advisory {
@@ -274,6 +307,15 @@ footer {
 
     .familymap {
         padding: 24px;
+    }
+
+    .gifts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .gifts > div {
+        grid-column: 1 / -1;
     }
 
     .timerz {

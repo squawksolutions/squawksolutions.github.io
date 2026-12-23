@@ -23,6 +23,10 @@ Commit only as `squawkstudio@users.noreply.github.com`, as this clone's git conf
 
 `timerz/` is a compiled build (Create React App output: hashed `static/js`, `static/css`, `asset-manifest.json`) that is **published into this repo by a separate, private repository**. Do not hand-edit, regenerate, or delete its contents — a careless push from this repo can wipe what the other repo deployed. Treat it as read-only here. The same caution applies to any future subfolder owned by another repo (this repo must stay public for Pages; subfolder repos can be private).
 
+## `/desk-gifts/` is another repo's site
+
+GitHub Pages serves the public repo `squawksolutions/desk-gifts` at `www.squawksolutions.com/desk-gifts/`. Never add a `desk-gifts/` folder here: two sites would claim one address. The landing page loads its two desk gift pictures from there by full address, so no copy is kept here and a local preview shows them. That section, `#gifts`, shows designs nobody has built yet, so it never says one is in stock.
+
 ## Page structure
 
 The site is hand-written HTML/CSS/JS — edit the source files directly, there is nothing to compile:
