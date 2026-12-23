@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Squawk Solutions, LLC — Innovative Software Development</title>
+    <title>Squawk Solutions, LLC: Apps and Technology Advisory</title>
     <link rel="stylesheet" href="styles.css"/>
     <script src="video.js" type="text/javascript"></script>
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -12,7 +12,7 @@
     <link rel="manifest" href="/site.webmanifest">
     <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
     <link rel="canonical" href="https://www.squawksolutions.com" />
-    <meta name="description" content="Squawk Solutions LLC is a software development company specializing in innovative applications and solutions.">
+    <meta name="description" content="Squawk Solutions makes Family Map, a private family tree app, and TimerZ, a timer for iPhone, iPad and Apple TV, and advises organizations on technology.">
     <meta name="msapplication-TileColor" content="#da532c">
     <meta name="theme-color" content="#ffffff">
 
@@ -20,17 +20,17 @@
     <meta property="og:site_name" content="Squawk Solutions, LLC">
     <meta property="og:url" content="https://www.squawksolutions.com/">
     <meta property="og:title" content="Squawk Solutions, LLC">
-    <meta property="og:description" content="Squawk Solutions LLC is a software development company specializing in innovative applications and solutions.">
+    <meta property="og:description" content="Squawk Solutions makes Family Map, a private family tree app, and TimerZ, a timer for iPhone, iPad and Apple TV, and advises organizations on technology.">
     <meta property="og:image" content="https://www.squawksolutions.com/images/og-banner.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/png">
-    <meta property="og:image:alt" content="Squawk Solutions, LLC — innovative software & apps">
+    <meta property="og:image:alt" content="Squawk Solutions, LLC: apps and technology advisory">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Squawk Solutions, LLC">
-    <meta name="twitter:description" content="Squawk Solutions LLC is a software development company specializing in innovative applications and solutions.">
+    <meta name="twitter:description" content="Squawk Solutions makes Family Map, a private family tree app, and TimerZ, a timer for iPhone, iPad and Apple TV, and advises organizations on technology.">
     <meta name="twitter:image" content="https://www.squawksolutions.com/images/og-banner.png">
-    <meta name="twitter:image:alt" content="Squawk Solutions, LLC — innovative software & apps">
+    <meta name="twitter:image:alt" content="Squawk Solutions, LLC: apps and technology advisory">
 
     <script type="application/ld+json">
     {
@@ -38,32 +38,93 @@
         "@type": "Organization",
         "name": "Squawk Solutions, LLC",
         "url": "https://www.squawksolutions.com",
+        "email": "contact@squawksolutions.com",
+        "alternateName": "Squawk Studio",
         "logo": "https://www.squawksolutions.com/images/squawky.png",
-        "description": "Squawk Solutions LLC is a software development company specializing in innovative applications and solutions."
+        "description": "Squawk Solutions makes Family Map, a private family tree app, and TimerZ, a timer for iPhone, iPad and Apple TV, and advises organizations on technology."
     }
     </script>
 </head>
 <body>
-    <h1 style="text-align:center;">Squawk Solutions, LLC</h1>
     <button id="video_pop" type="button" onclick="onPopClick()" aria-label="Close video"></button>
-    <button type="button" class="logoButton" onclick="onVideoClick('images/squawk-diamond.mp4');" aria-label="Play Squawk Solutions intro video">
-        <div class="logo">
-            <img class="logoImage" src="images/squawky.png" alt="squawky"/>
+
+    <header class="masthead wrap">
+        <div class="mastheadText">
+            <h1>Squawk Solutions, LLC</h1>
+            <p>We make <a href="#products">apps for families and everyday life</a>, and <a href="#advisory">advise organizations</a> on technology.</p>
         </div>
-    </button>
-    <div class="apps">
-        <a href="https://familymap.ai">
-            <img class="appImage" src="images/logo-familymap.png" alt="Family Map AI"/>
-        </a>
-        <a href="https://shiftfabric.com/">
-            <img class="appImage" src="images/ShiftFabric-logo.png" alt="Shift Fabric"/>
-        </a> 
-        <a href="https://bizallie.com/">
-            <img class="appImage" src="images/aura-logo.svg" alt="Aura Voice Intelligence"/>
-        </a> 
-        <a href="../timerz/">
-            <img class="appImage" src="images/logo-timerZ.png" alt="Timer Z App"/>
-        </a> 
-    </div>
+        <button type="button" class="logoButton" onclick="onVideoClick('images/squawk-diamond.mp4');" aria-label="Play Squawk Solutions intro video">
+            <img class="logoImage" src="images/squawky.png" alt="" width="1400" height="1400"/>
+        </button>
+    </header>
+
+    <main>
+        <section id="products" class="wrap" aria-labelledby="products-title">
+            <h2 id="products-title">Our apps</h2>
+
+            <article class="familymap">
+                <div class="familymapText">
+                    <div class="appName">
+                        <img src="images/logo-familymap.png" alt="" width="56" height="56"/>
+                        <h3>Family Map</h3>
+                    </div>
+                    <p class="pitch">Tell your family's story in your own words, and watch the family tree draw itself.</p>
+                    <p>An AI biographer adds each person as you talk. Invite relatives to fill in the rest, and keep it all private to your family.</p>
+                    <a class="button" href="https://familymap.ai">Start your Family Map for free</a>
+                </div>
+                <img class="poster" src="images/familymap-poster.webp" alt="A Family Map poster showing four generations of a fictional family, the Harpers" width="1800" height="1350"/>
+            </article>
+
+            <article class="timerz">
+                <img src="images/logo-timerZ.png" alt="" width="88" height="88"/>
+                <div>
+                    <h3>TimerZ</h3>
+                    <p>Name your timers, run them side by side, or chain them so one starts the next. For iPhone, iPad and Apple TV. Free for two timers; Pro is unlimited, with no ads.</p>
+                </div>
+                <p class="links">
+                    <a href="https://apps.apple.com/us/app/id420191007">Get it on the App Store</a>
+                    <a href="timerz/">See what it does</a>
+                </p>
+            </article>
+        </section>
+
+        <section id="advisory" class="advisory" aria-labelledby="advisory-title">
+            <div class="wrap">
+                <h2 id="advisory-title">Technology advisory</h2>
+                <div>
+                    <p class="pitch">We advise organizations on technology strategy and acquisitions.</p>
+                    <p>Client work is confidential, so we don't list it here. Tell us what you're deciding, and we'll talk about whether we can help.</p>
+                    <a class="button" href="mailto:contact@squawksolutions.com?subject=Technology%20advisory">Email us about advisory work</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap" aria-labelledby="prototypes-title">
+            <h2 id="prototypes-title">In development</h2>
+            <p class="sectionNote">Working prototypes, not open to the public yet.</p>
+            <ul class="prototypes">
+                <li>
+                    <img src="images/ShiftFabric-logo.png" alt="" width="56" height="56"/>
+                    <div>
+                        <h3>ShiftFabric</h3>
+                        <p>Shift scheduling for healthcare facilities and the agencies that staff them.</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="images/aura-logo.svg" alt="" width="56" height="56"/>
+                    <div>
+                        <h3>Aura</h3>
+                        <p>Voice insights that help shops and quick-service restaurants with safety, compliance and coaching.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="wrap">
+        <p><a href="mailto:contact@squawksolutions.com">contact@squawksolutions.com</a></p>
+        <p>Privacy: <a href="https://familymap.ai/privacy">Family Map</a>, <a href="timerz/#/privacy">TimerZ</a></p>
+        <p>© 2026 Squawk Solutions, LLC, formerly Squawk Studio</p>
+    </footer>
 </body>
 </html>

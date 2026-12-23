@@ -45,7 +45,7 @@ magick -size 1200x630 xc:white \
   -gravity NorthWest \
   -font "$ARIAL_BOLD" -fill "$DARK" -pointsize 92 -annotate +590+195 "Squawk" \
   -font "$ARIAL_BOLD" -fill "$DARK" -pointsize 92 -annotate +590+307 "Solutions" \
-  -font "$ARIAL"      -fill "$GREY" -pointsize 36 -annotate +594+387 "Innovative software & apps" \
+  -font "$ARIAL"      -fill "$GREY" -pointsize 36 -annotate +594+387 "Apps & technology advisory" \
   \( "$TMP/cta.png" \) -gravity NorthWest -geometry +590+432 -composite \
   -strip -depth 8 \
   images/og-banner.png

@@ -1,39 +1,304 @@
-body {
-    font: 15px Tahoma, sans-serif;
-    text-align: center;
+:root {
+    --ink: #262322;          /* the toucan's feathers */
+    --ink-soft: #5b5653;
+    --paper: #ffffff;
+    --rule: #e2dfdc;
+    --beak: #f58220;         /* the banner's orange; too light for text on white */
+    --beak-deep: #b04a00;    /* the same orange, dark enough to read as a link */
+    --leaf: #2b6e51;         /* Family Map's own green and cream */
+    --leaf-paper: #f7f3ea;
 }
 
-a:link {
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.55 "Avenir Next", Avenir, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3, p, ul {
+    margin: 0;
+}
+
+h1, h2, h3 {
+    line-height: 1.15;
+    text-wrap: balance;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.35rem;
+}
+
+a {
+    color: var(--beak-deep);
+    text-underline-offset: 0.18em;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--beak);
+    outline-offset: 3px;
+}
+
+.wrap {
+    max-width: 1080px;
+    margin-inline: auto;
+    padding-inline: 24px;
+}
+
+.pitch {
+    font-size: 1.35rem;
+    line-height: 1.35;
+    text-wrap: balance;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
     text-decoration: none;
 }
 
+.button:hover {
+    text-decoration: underline;
+}
+
+/* Masthead: the toucan faces left, so it sits on the right, beak towards the words. */
+
+.masthead {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    align-items: center;
+    gap: 32px;
+    padding-block: 32px;
+}
+
+.masthead h1 {
+    font-size: clamp(2.2rem, 5.2vw, 3.6rem);
+    letter-spacing: -0.02em;
+}
+
+.masthead p {
+    max-width: 32em;
+    margin-top: 16px;
+    font-size: 1.3rem;
+    line-height: 1.45;
+}
+
 .logoButton {
-    background: none;
-    border: none;
     padding: 0;
+    border: none;
+    border-radius: 16px;
+    background: none;
     cursor: pointer;
 }
 
 .logoImage {
-    max-width: 100%;
-    width: 600px;
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.apps {
+/* Apps */
+
+#products {
+    padding-bottom: 72px;
+}
+
+.familymap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    padding: 40px;
+    border-radius: 16px;
+    background: var(--leaf-paper);
+}
+
+.familymapText > * + * {
+    margin-top: 16px;
+}
+
+.appName {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.appName h3 {
+    font-size: 2rem;
+}
+
+.familymap .button {
+    margin-top: 24px;
+    background: var(--leaf);
+    color: #fff;
+}
+
+.poster {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 14px rgba(38, 35, 34, 0.16);
+}
+
+.timerz {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 24px;
+    margin-top: 20px;
+    padding: 28px 40px;
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+}
+
+.timerz h3 + p {
+    max-width: 34em;
+    margin-top: 6px;
+}
+
+.links {
+    display: grid;
+    gap: 8px;
+}
+
+/* Advisory: a full-width band, so it reads as a second business and not a third app. */
+
+.advisory {
+    background: var(--ink);
+    color: #fff;
+}
+
+.advisory .wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 40px;
+    padding-block: 64px;
+}
+
+.advisory .pitch + p {
+    max-width: 34em;
+    margin-top: 12px;
+    color: #d9d4d0;
+}
+
+.advisory .button {
+    margin-top: 24px;
+    background: var(--beak);
+    color: var(--ink);
+}
+
+/* Prototypes */
+
+main > section:last-child {
+    padding-block: 64px;
+}
+
+.sectionNote {
+    margin-top: 6px;
+    color: var(--ink-soft);
+}
+
+.prototypes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    margin-top: 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.prototypes li {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.prototypes img {
+    flex: none;
+    object-fit: contain;
+}
+
+.prototypes p {
+    margin-top: 4px;
+    color: var(--ink-soft);
+}
+
+footer {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    align-items: center;
+    justify-content: space-between;
+    gap: 8px 32px;
+    padding-block: 28px;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
 }
 
-.appImage {
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
-    border: 5px solid lightgrey;
-    border-radius: 20px;
+@media (max-width: 760px) {
+    .masthead {
+        grid-template-columns: minmax(0, 1fr) 120px;
+        gap: 12px;
+        align-items: start;
+        padding-block: 24px 32px;
+    }
+
+    .masthead h1 {
+        font-size: 1.75rem; /* keeps the name to two lines beside the toucan */
+    }
+
+    .masthead p {
+        font-size: 1.1rem;
+    }
+
+    .familymap,
+    .advisory .wrap,
+    .prototypes {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .familymap {
+        padding: 24px;
+    }
+
+    .timerz {
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .timerz img {
+        width: 64px;
+        height: 64px;
+        align-self: start;
+    }
+
+    .timerz .links {
+        grid-column: 2;
+    }
+
+    .advisory .wrap {
+        gap: 16px;
+        padding-block: 48px;
+    }
 }
+
+/* The logo video, over the page */
 
 #video_pop {
     z-index: 9999;

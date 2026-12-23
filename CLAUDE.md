@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## About this file
 
 - **What goes here:** what the site is, how it ships, its page structure, and rules for editing it that the files don't show, each with its reason.
-- **What goes elsewhere:** what the repo is for and how the domain reaches it in `README.md`; a fact about one file in a comment beside it; why a change was made in its commit message. The site is small enough that these two files hold everything, so there is no `docs/` folder.
+- **What goes elsewhere:** what the repo is for, how to run it locally and how the domain reaches it in `README.md`; a fact about one file in a comment beside it; why a change was made in its commit message. The site is small enough that these two files hold everything, so there is no `docs/` folder.
 - **This repo is public,** this file included: nothing private goes in it.
 - **Before adding a line, name the rule it states,** and sharpen an existing rule rather than adding a neighbour.
 
@@ -15,7 +15,7 @@ A plain static website for Squawk Solutions, LLC, served via GitHub Pages at `ww
 
 ## Deployment
 
-The `gh-pages` branch *is* production. A plain `git push` to `gh-pages` publishes the site immediately — there is no CI or build. Preview locally by opening `index.html` directly or with any static server (e.g. `python3 -m http.server`).
+The `gh-pages` branch *is* production. A plain `git push` to `gh-pages` publishes the site immediately — there is no CI or build. Preview locally first, as `README.md` describes.
 
 Commit only as `squawkstudio@users.noreply.github.com`, as this clone's git config is set: every commit's address is public here, and a real one would publish it.
 
@@ -27,9 +27,10 @@ Commit only as `squawkstudio@users.noreply.github.com`, as this clone's git conf
 
 The site is hand-written HTML/CSS/JS — edit the source files directly, there is nothing to compile:
 
-- `index.html` — the landing page. The `.apps` grid is a list of `<a><img></a>` tiles linking to external products (familymap.ai, shiftfabric.com, bizallie.com, the local `timerz/` app, etc.). To add/change/reorder a product, edit this grid and add its logo under `images/`.
+- `index.html` — the landing page, grouped by what a visitor can do: use an app (`#products`, Family Map largest because it is the main product), hire us (`#advisory`), or see what is in development. A product moves from In development to Our apps, and gets a link, once its site is open to the public, so the page never links to a dead one. The advisory section names no client and describes no engagement: that work is confidential.
 - `video.js` — `onVideoClick(link)` / `onPopClick()` drive a fullscreen modal that plays the logo video (`images/squawk-diamond.mp4`) when the logo is clicked.
-- `styles.css` — all styling, including `#video_pop` (the modal overlay) and `.appImage` (the product tiles).
+- `styles.css` — all styling, including `#video_pop` (the modal overlay); its colours are the variables at the top.
+- `images/familymap-poster.webp` — a copy of Family Map's own sample poster, of a fictional family. Never replace it with a real family's map.
 - Root also holds favicons / PWA manifest assets (`site.webmanifest`, `browserconfig.xml`, `*.png`, `favicon.ico`) referenced from `index.html`.
 
 ## Social share image
