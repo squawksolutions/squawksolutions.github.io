@@ -6,6 +6,8 @@ There are subfolders in here that is published to by other repo, e.g. `www.timer
 
 This repo must be `public` per Github, but the subfolder repos can remain as `private`.
 
+The desk gifts work differently: they are a site of their own, in the public repo [desk-gifts](https://github.com/squawksolutions/desk-gifts), and nothing from it is copied here. GitHub Pages serves its `main` branch at [www.squawksolutions.com/desk-gifts/](https://www.squawksolutions.com/desk-gifts/). The landing page links to it and loads two of its pictures, so moving or renaming those pages or pictures there breaks the landing page here.
+
 A simple `git push` would publish the contents, but be careful to not destroy the contents of the subfolders. 
 
 ## Run it locally
