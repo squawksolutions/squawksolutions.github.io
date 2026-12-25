@@ -34,7 +34,7 @@
             <li><b>Join the ring's own WiFi</b> from your phone. The network has your ring's name, such as <b>Stock Ring</b> or <b>Stock Ring Mini</b>, and the password is <code>squawksolutions</code>.</li>
             <li><b>Pick your home WiFi</b> on the page that opens, and type its password. If no page opens, go to <a href="http://192.168.4.1/">http://192.168.4.1</a>. It needs a 2.4 GHz network.</li>
             <li><b>Open the ring's page.</b> Put your phone back on your home WiFi and go to <a href="http://stock-ring.local/">http://stock-ring.local</a>, or for a Mini <a href="http://stock-ring-mini.local/">http://stock-ring-mini.local</a>. If it doesn't open, use the address your router lists for the ring.</li>
-            <li><b>Add your Finnhub key,</b> which is where the prices come from. Sign up for free at <a href="https://finnhub.io/register">finnhub.io</a>, copy your API key, paste it into <b>Finnhub Key</b> and press Enter. The lights fill in within a minute.</li>
+            <li><b>Update it.</b> If <b>Firmware</b> says a newer version is available, press <b>Update Firmware</b>. Versions before 1.0.5 ask for a Finnhub key, which newer ones don't need.</li>
         </ol>
 
         <h2>Choose your stocks</h2>
@@ -67,7 +67,7 @@
                 <text x="54" y="114" text-anchor="start" font-size="13" font-weight="600" fill="#262322">AAPL</text>
                 </svg>
             <ul>
-                <li><b>Weight:</b> a dash and a number from 0 to 10 after a symbol sets how bright its light is, so <code>QQQ-7</code> shines at 70%, and a symbol with no number at 100%.</li>
+                <li><b>Weight:</b> a dash and a number from 0 to 10 after a symbol sets how bright its light is, so <code>QQQ-7</code> shines at 70% of Brightness, and a symbol with no number at all of it.</li>
                 <li><b>Gap:</b> nothing between two commas leaves that light dark.</li>
                 <li><b>Indexes</b> aren't available, so use an ETF that follows one, such as SPY for the S&amp;P 500.</li>
             </ul>
@@ -84,12 +84,12 @@
 
         <h2>Other settings</h2>
         <table class="facts">
-            <tr><th scope="row">Brightness</th><td>How bright the ring is while the market is open.</td></tr>
-            <tr><th scope="row">Off-hours brightness</th><td>How bright it is while the market is closed, as a share of Brightness. 0 turns it off.</td></tr>
+            <tr><th scope="row">Brightness</th><td>The most light the ring gives, day or night, from 0 (off) to 10.</td></tr>
+            <tr><th scope="row">Off-hours brightness</th><td>How bright it is while the market is closed, as a percentage of Brightness: at 50% it gives half as much light. 0 turns it off.</td></tr>
             <tr><th scope="row">Time Zone</th><td>Set this to yours, for Display Off and the times on the page.</td></tr>
             <tr><th scope="row">Display Off From, Until</th><td>Keeps the ring dark each night, for example from <code>10 PM</code> until <code>7 AM</code>. Leave either one blank to keep it on.</td></tr>
             <tr><th scope="row">Firmware</th><td>Says when a newer version is available. Press <b>Update Firmware</b> to install it; your settings stay.</td></tr>
-            <tr><th scope="row">Forget WiFi</th><td>Erases your WiFi network and starts setup again. Before giving the ring away, clear Finnhub Key first.</td></tr>
+            <tr><th scope="row">Forget WiFi</th><td>Erases your WiFi network and starts setup again, for example before giving the ring away.</td></tr>
             <tr><th scope="row">MQTT</th><td>For home automation. Leave it blank if you don't use an MQTT broker.</td></tr>
         </table>
 
