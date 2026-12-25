@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Ring User Guide | Squawk Solutions</title>
+    <!-- The Stock Ring's own web page links here from its logo, so keep this address. -->
+    <link rel="canonical" href="https://www.squawksolutions.com/guide/stock-ring/">
+    <meta name="description" content="Set up your Stock Ring, choose its stocks, and read its lights.">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/guide/guide.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.squawksolutions.com/guide/stock-ring/">
+    <meta property="og:title" content="Stock Ring User Guide">
+    <meta property="og:description" content="Set up your Stock Ring, choose its stocks, and read its lights.">
+    <meta property="og:image" content="https://www.squawksolutions.com/images/og-banner.png">
+</head>
+<body>
+    <header class="guideHead wrap guideWidth">
+        <a href="/"><img src="/images/wordmark.svg" alt="Squawk Solutions, LLC" width="1030" height="344"></a>
+        <a href="/guide/octet/">Octet guide</a>
+    </header>
+
+    <main class="guide wrap">
+        <h1>Stock Ring User Guide</h1>
+        <p class="pitch">Each light is one stock. Green is up from the previous close, red is down, and a stronger color is a bigger move.</p>
+
+        <h2>Set it up</h2>
+        <ol class="steps">
+            <li><b>Plug it into USB power.</b> A blue light circles the ring until it's on your WiFi.</li>
+            <li><b>Join the ring's own WiFi</b> from your phone. The network has your ring's name, such as <b>Stock Ring</b> or <b>Stock Ring Mini</b>, and the password is <code>squawksolutions</code>.</li>
+            <li><b>Pick your home WiFi</b> on the page that opens, and type its password. If no page opens, go to <a href="http://192.168.4.1/">http://192.168.4.1</a>. It needs a 2.4 GHz network.</li>
+            <li><b>Open the ring's page.</b> Put your phone back on your home WiFi and go to <a href="http://stock-ring.local/">http://stock-ring.local</a>, or for a Mini <a href="http://stock-ring-mini.local/">http://stock-ring-mini.local</a>. If it doesn't open, use the address your router lists for the ring.</li>
+            <li><b>Add your Finnhub key,</b> which is where the prices come from. Sign up for free at <a href="https://finnhub.io/register">finnhub.io</a>, copy your API key, paste it into <b>Finnhub Key</b> and press Enter. The lights fill in within a minute.</li>
+        </ol>
+
+        <h2>Choose your stocks</h2>
+        <p>In <b>Symbols</b>, type up to 16 US stocks or ETFs with commas between them, and press Enter. They run clockwise from the top, and fewer than 16 are spread around the ring. This is <code>SPY,QQQ-7,,AAPL</code>:</p>
+        <div class="example">
+            <svg viewBox="0 0 220 220" role="img" aria-label="A ring of 16 lights: SPY green at the top, QQQ a dimmer green at the right, a dark light at the bottom, and AAPL red at the left">
+                <circle cx="110" cy="110" r="82" fill="none" stroke="#262322" stroke-width="30"/>
+                <circle cx="110.0" cy="28.0" r="9" fill="#45403d"/>
+                <circle cx="110.0" cy="28.0" r="9" fill="#1fb35b" opacity="1"/>
+                <circle cx="141.4" cy="34.2" r="9" fill="#45403d"/>
+                <circle cx="168.0" cy="52.0" r="9" fill="#45403d"/>
+                <circle cx="185.8" cy="78.6" r="9" fill="#45403d"/>
+                <circle cx="192.0" cy="110.0" r="9" fill="#45403d"/>
+                <circle cx="192.0" cy="110.0" r="9" fill="#1fb35b" opacity="0.7"/>
+                <circle cx="185.8" cy="141.4" r="9" fill="#45403d"/>
+                <circle cx="168.0" cy="168.0" r="9" fill="#45403d"/>
+                <circle cx="141.4" cy="185.8" r="9" fill="#45403d"/>
+                <circle cx="110.0" cy="192.0" r="9" fill="#45403d"/>
+                <circle cx="78.6" cy="185.8" r="9" fill="#45403d"/>
+                <circle cx="52.0" cy="168.0" r="9" fill="#45403d"/>
+                <circle cx="34.2" cy="141.4" r="9" fill="#45403d"/>
+                <circle cx="28.0" cy="110.0" r="9" fill="#45403d"/>
+                <circle cx="28.0" cy="110.0" r="9" fill="#e0342b" opacity="1"/>
+                <circle cx="34.2" cy="78.6" r="9" fill="#45403d"/>
+                <circle cx="52.0" cy="52.0" r="9" fill="#45403d"/>
+                <circle cx="78.6" cy="34.2" r="9" fill="#45403d"/>
+                <text x="110" y="60" text-anchor="middle" font-size="13" font-weight="600" fill="#262322">SPY</text>
+                <text x="166" y="114" text-anchor="end" font-size="13" font-weight="600" fill="#262322">QQQ-7</text>
+                <text x="110" y="168" text-anchor="middle" font-size="13" font-weight="600" fill="#262322">(empty)</text>
+                <text x="54" y="114" text-anchor="start" font-size="13" font-weight="600" fill="#262322">AAPL</text>
+                </svg>
+            <ul>
+                <li><b>Weight:</b> a dash and a number from 0 to 10 after a symbol sets how bright its light is, so <code>QQQ-7</code> shines at 70%, and a symbol with no number at 100%.</li>
+                <li><b>Gap:</b> nothing between two commas leaves that light dark.</li>
+                <li><b>Indexes</b> aren't available, so use an ETF that follows one, such as SPY for the S&amp;P 500.</li>
+            </ul>
+        </div>
+
+        <h2>What the lights mean</h2>
+        <table class="facts">
+            <tr><th scope="row">Green or red</th><td>Up or down from the previous close, at full color from 2%.</td></tr>
+            <tr><th scope="row">White</th><td>Within 0.1% of the previous close.</td></tr>
+            <tr><th scope="row">The whole ring is dim</th><td>The market is closed, and you're seeing the last session's moves. It dims about half an hour after the close.</td></tr>
+            <tr><th scope="row">A light fades out and back</th><td>That price just changed. Only rings with a screen do this, as the screen names the stock.</td></tr>
+            <tr><th scope="row">Blue</th><td>Bright blue is waiting for a first price. Dim blue has no price, so check the symbol.</td></tr>
+        </table>
+
+        <h2>Other settings</h2>
+        <table class="facts">
+            <tr><th scope="row">Brightness</th><td>How bright the ring is while the market is open.</td></tr>
+            <tr><th scope="row">Off-hours brightness</th><td>How bright it is while the market is closed, as a share of Brightness. 0 turns it off.</td></tr>
+            <tr><th scope="row">Time Zone</th><td>Set this to yours, for Display Off and the times on the page.</td></tr>
+            <tr><th scope="row">Display Off From, Until</th><td>Keeps the ring dark each night, for example from <code>10 PM</code> until <code>7 AM</code>. Leave either one blank to keep it on.</td></tr>
+            <tr><th scope="row">Firmware</th><td>Says when a newer version is available. Press <b>Update Firmware</b> to install it; your settings stay.</td></tr>
+            <tr><th scope="row">Forget WiFi</th><td>Erases your WiFi network and starts setup again. Before giving the ring away, clear Finnhub Key first.</td></tr>
+            <tr><th scope="row">MQTT</th><td>For home automation. Leave it blank if you don't use an MQTT broker.</td></tr>
+        </table>
+
+    </main>
+
+    <footer class="wrap guideWidth">
+        <p>Need a hand? <a href="mailto:contact@squawksolutions.com?subject=Stock%20Ring">contact@squawksolutions.com</a></p>
+        <p>© 2026 Squawk Solutions, LLC</p>
+    </footer>
+</body>
+</html>
