@@ -160,7 +160,7 @@
 
 @media print {
     @page {
-        margin: 9mm 14mm;
+        margin: 8mm 14mm;
     }
 
     * {
@@ -170,7 +170,7 @@
 
     body {
         font-size: 10.5px;
-        line-height: 1.4;
+        line-height: 1.35;
     }
 
     .guideHead {
@@ -200,7 +200,7 @@
     }
 
     .guide h2 {
-        margin-top: 10px;
+        margin-top: 8px;
         font-size: 14px;
         break-after: avoid;
     }
@@ -221,11 +221,15 @@
 
     .facts th,
     .facts td {
-        padding-block: 3px;
+        padding-block: 2px;
+    }
+
+    .facts th {
+        width: 20%;
     }
 
     .digits {
-        width: 96px;
+        width: 88px;
     }
 
     .labels {
