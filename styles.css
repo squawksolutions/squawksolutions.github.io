@@ -189,7 +189,7 @@ a:hover {
     gap: 8px;
 }
 
-/* Desk gifts: the pictures stand on the page, not in a card, so they don't read as two more apps. */
+/* Desk gifts and custom lamps: the pictures stand on the page, not in a card, so they don't read as two more apps. */
 
 .gifts {
     display: grid;
@@ -331,7 +331,7 @@ footer {
         gap: 20px;
     }
 
-    .gifts > div {
+    .gifts > div:first-child {
         grid-column: 1 / -1;
     }
 
